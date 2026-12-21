@@ -1,12 +1,6 @@
-> ## 🤔 What is this template all about?
+> ## What is this template all about?
 >
-> - This template can be used as a base layer for a multi-module Maven projects.
-> - Make the project easy to maintain with **7 issue templates**.
-> - Quick-start documentation with an extraordinary README structure.
-> - Manage issues with **20 issue labels**.
-> - Make _community healthier_ with all the guides like code of conduct, contributing, support, security...
-> - Learn more with the [official GitHub guide on creating repositories from a template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template).
-> - To start using it, click **[Use this template](https://github.com/IQKV/standard-maven-multi-project-layout/generate)** to create your new repository.
+> A production-ready starter kit that comes with the routine checks already in place — CI build, commit-message and pull-request title validation, and automated dependency updates. It lets you start from working functionality rather than wiring the basics from scratch.
 
 ---
 
